@@ -414,5 +414,13 @@ Your support helps keep clusters alive and CAN buses busy.
 
 ## 📜 License
 
-MIT License — Use at your own risk.  
-Not affiliated with Alfa Romeo, FCA, or Stellantis.
+[PolyForm Noncommercial 1.0.0](LICENSE): free for noncommercial use.
+Commercial use requires written permission from the author.
+
+Third-party libraries (e.g. MCP_CAN, LGPL-3.0) keep their own licenses.
+
+This project is provided "as is", without warranty. Use at your own risk:
+it is intended for sim racing use, not for installation in a road vehicle.
+
+Not affiliated with or endorsed by Alfa Romeo, FCA, or Stellantis.
+All trademarks belong to their respective owners.
