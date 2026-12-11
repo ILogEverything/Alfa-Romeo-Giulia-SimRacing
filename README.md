@@ -381,37 +381,52 @@ Videos are better:
     This is expected and will clear automatically after a few seconds.  
 
   - The following signals depend on game support:
-    - **Primary lights (indicators, headlights, fog lights)** → available only in BeamNG
-    - **Battery / Check Engine** → available only in BeamNG
+    - **Primary lights (indicators, headlights, front fog lights)** → available only in BeamNG
+    - **Doors / bonnet / tailgate** → available only in BeamNG
+    - **Handbrake / Check Engine** → available only in BeamNG
+
+  - The following signals need the **second CAN module (`CAN2_OPTIONAL`)**, which is disabled by default:
+    - Primary lights, doors, external temperature, MEDIA text
 
   - The following values are approximated:
-    - **Oil temperature (Assetto Corsa)** → derived from water temperature
+    - **Oil temperature (both games)** → derived from coolant temperature
+    - **Instant fuel consumption (both games)** → estimated from RPM and pedal position (BETA)
     - **DNA (Assetto Corsa)** → simplified (Race / Normal only)
 
+  - **Battery light** → not currently driven (BeamNG sends it, the firmware does not map it yet)
+
 - **BeamNG.drive**:
-  - Requires **OutGauge enabled**
+  - Requires **OutGauge enabled** and **mod installed**
 
   - Fully supported:
     - Primary lights
-    - Secondary warnings (ABS, ESC, handbrake, battery, MIL)
-    - Gear, RPM, speed, fuel, DNA
+    - Warnings (ABS active, ESC, handbrake, MIL)
+    - Doors, bonnet, tailgate
+    - Gear, RPM, speed, fuel, pedal, G-meter
+    - DNA (all 4 modes, follows the game's ESC / drive-mode selector)
+    - Tyre pressures and TPMS alarm
+    - Game time, external temperature
 
   - Limitations:
-    - **Oil temperature may have a mapping mismatch
-    - **External temperature is not transmitted**
+    - **Oil temperature may have a mapping mismatch**
+    - **`lap:position`** is shown only if a scenario or mod sets `ARG_POS` / `ARG_LAP`, in free roam the cluster shows the clock
 
 - **Assetto Corsa**:
-   - No plugin required — uses **shared memory**
 
    - Supported:
-     - Core telemetry (RPM, speed, gear, fuel)
-     - Secondary warnings (ABS, ESC)
+     - Core telemetry (RPM, speed, gear, fuel, pedal)
+     - Warnings (ABS active, ABS lamp, ESC)
+     - G-meter
+     - Tyre pressures and TPMS alarm
      - External temperature
      - Lap time via MEDIA
+     - `lap:position` on the clock during a live session, PC time otherwise
 
    - Limitations:
      - **No primary lights support** (indicators, headlights, fog lights)
+     - **No doors support**
      - **No handbrake / battery / check engine signals**
+     - **DNA is limited** to Race / Normal
 
 ---
 
