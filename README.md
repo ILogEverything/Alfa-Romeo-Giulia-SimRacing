@@ -321,32 +321,38 @@ Use the following parameters in Python script:
 
 ## 🧪 Feature Support
 
-| Feature                  | Can Bus                                                                       |
-|--------------------------|-------------------------------------------------------------------------------|
-| **RPM**                  | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **Speed**                | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **Oil Temperature**      | CAN1 – Assetto Corsa / BeamNG (possible mismatch due to static OEM map)       |
-| **Fuel Level**           | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **ABS Light (lamp)**     | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **ABS Active**           | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **ESC Light**            | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **ESC Active (TC/ESP)**  | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **Handbrake Light**      | CAN1 – Only BeamNG                                                            |
-| **Battery Light**        | CAN1 – Only BeamNG                                                            |
-| **Check Engine (MIL)**   | CAN1 – Only BeamNG                                                            |
-| **Left Indicator**       | CAN2 – Only BeamNG                                                            |
-| **Right Indicator**      | CAN2 – Only BeamNG                                                            |
-| **Position Lights**      | CAN2 – Only BeamNG                                                            |
-| **Low Beam**             | CAN2 – Only BeamNG                                                            |
-| **High Beam**            | CAN2 – Only BeamNG                                                            |
-| **Front Fog Lights**     | CAN2 – Only BeamNG                                                            |
-| **Rear Fog Lights**      | CAN2 – Not currently driven by scripts                                        |
-| **Auto Lights**          | CAN2 – Not currently driven by scripts                                        |
-| **DNA Mode**             | CAN1 – BeamNG / Assetto Corsa (limited: Race/Normal only)                     |
-| **Shift Light**          | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **Current Gear**         | CAN1 – BeamNG / Assetto Corsa                                                 |
-| **External Temperature** | CAN2 – Assetto Corsa / BeamNG (BeamNG is static 20°)                          |
-| **MEDIA**                | CAN2 – Assetto Corsa (Best lap, or current if unavailable) / BeamNG (dummy)   |
+| Feature                     | Can Bus                                                                          |
+|-----------------------------|----------------------------------------------------------------------------------|
+| **RPM**                     | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Speed**                   | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Current Gear**            | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Accelerator Pedal**       | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Fuel Level**              | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Instant Fuel Consumption**| CAN1 – BeamNG / Assetto Corsa (BETA, estimated from RPM and pedal)               |
+| **Oil Temperature**         | CAN1 – BeamNG / Assetto Corsa (possible mismatch due to static OEM map) |
+| **G-Meter**                 | CAN1 – BeamNG / Assetto Corsa (longitudinal and lateral acceleration)            |
+| **Tyre Pressures (TPMS)**   | CAN1 – BeamNG / Assetto Corsa (shown by the cluster only while a wheel is in alarm) |
+| **ABS Light (lamp)**        | CAN1 – Only Assetto Corsa (lit when ABS is disabled)                             |
+| **ABS Active**              | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **ESC Off Light**           | CAN1 – BeamNG / Assetto Corsa (follows the Race DNA mode)                        |
+| **ESC Active (TC/ESP)**     | CAN1 – BeamNG / Assetto Corsa                                                    |
+| **Handbrake Light**         | CAN1 – Only BeamNG                                                               |
+| **Check Engine (MIL)**      | CAN1 – Only BeamNG                                                               |
+| **Battery Light**           | Not currently driven (sent by BeamNG, not mapped in the firmware)                |
+| **DNA Mode**                | CAN1 – BeamNG (all modes, follows the game's ESC) / Assetto Corsa (limited: Race/Normal only) |
+| **Shift Light**             | CAN1 – BeamNG / Assetto Corsa (requires `SHIFT` in `Config.h`)                   |
+| **Clock**                   | CAN1 + CAN2 – BeamNG / Assetto Corsa (`lap:position` session > game time > PC time) |
+| **Left Indicator**          | CAN2 – Only BeamNG                                                               |
+| **Right Indicator**         | CAN2 – Only BeamNG                                                               |
+| **Position Lights**         | CAN2 – Only BeamNG                                                               |
+| **Low Beam**                | CAN2 – Only BeamNG                                                               |
+| **High Beam**               | CAN2 – Only BeamNG                                                               |
+| **Front Fog Lights**        | CAN2 – Only BeamNG                                                               |
+| **Rear Fog Lights**        | CAN2 – Not currently driven by scripts                                           |
+| **Auto Lights**             | CAN2 – Not currently driven by scripts                                           |
+| **Doors / Bonnet / Tailgate** | CAN2 – Only BeamNG                                                             |
+| **External Temperature**    | CAN2 – BeamNG / Assetto Corsa                                                    |
+| **MEDIA**                   | CAN2 – Assetto Corsa (Best lap > current) / BeamNG (dummy value) |
 
 > ⚠️ When the cluster is in **RACE** profile, **MEDIA** and **External Temp** are not shown on 7" displays — this is **OEM behavior**.
 
