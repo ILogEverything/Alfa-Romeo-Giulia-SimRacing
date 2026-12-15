@@ -376,10 +376,6 @@ Videos are better:
 
 ## ⚠️ Known Notes
 
-- **General**:
-  - On first cluster power-up, a **handbrake system fault warning** may appear.  
-    This is expected and will clear automatically after a few seconds.  
-
   - The following signals depend on game support:
     - **Primary lights (indicators, headlights, front fog lights)** → available only in BeamNG
     - **Doors / bonnet / tailgate** → available only in BeamNG
@@ -391,36 +387,18 @@ Videos are better:
   - The following values are approximated:
     - **Oil temperature (both games)** → derived from coolant temperature
     - **Instant fuel consumption (both games)** → estimated from RPM and pedal position (BETA)
-    - **DNA (Assetto Corsa)** → simplified (Race / Normal only)
+    - **DNA on Assetto Corsa** → simplified (Race / Normal only)
 
   - **Battery light** → not currently driven (BeamNG sends it, the firmware does not map it yet)
 
 - **BeamNG.drive**:
   - Requires **OutGauge enabled** and **mod installed**
 
-  - Fully supported:
-    - Primary lights
-    - Warnings (ABS active, ESC, handbrake, MIL)
-    - Doors, bonnet, tailgate
-    - Gear, RPM, speed, fuel, pedal, G-meter
-    - DNA (all 4 modes, follows the game's ESC / drive-mode selector)
-    - Tyre pressures and TPMS alarm
-    - Game time, external temperature
-
   - Limitations:
     - **Oil temperature may have a mapping mismatch**
     - **`lap:position`** is shown only if a scenario or mod sets `ARG_POS` / `ARG_LAP`, in free roam the cluster shows the clock
 
 - **Assetto Corsa**:
-
-   - Supported:
-     - Core telemetry (RPM, speed, gear, fuel, pedal)
-     - Warnings (ABS active, ABS lamp, ESC)
-     - G-meter
-     - Tyre pressures and TPMS alarm
-     - External temperature
-     - Lap time via MEDIA
-     - `lap:position` on the clock during a live session, PC time otherwise
 
    - Limitations:
      - **No primary lights support** (indicators, headlights, fog lights)
